@@ -1,0 +1,110 @@
+{
+ "name": "The Noise",
+ "titles": {},
+ "noticed": [
+  [
+   "What is that hum?",
+   "/hums/#what-is-the-hum"
+  ],
+  [
+   "I hear their bass but not the song",
+   "/basics/#why-can-i-hear-bass-through-my-wall-but-not-voices"
+  ],
+  [
+   "A bird is singing at 3 am",
+   "/nature/#why-is-a-bird-singing-at-3-a-m"
+  ],
+  [
+   "The truck won't stop beeping",
+   "/construction/#why-do-trucks-beep-when-they-back-up"
+  ],
+  [
+   "The train screams on the curve",
+   "/transit/#why-do-trains-screech-on-curves"
+  ],
+  [
+   "The siren rattled my car",
+   "/sirens/#what-is-the-police-siren-that-makes-my-car-shake"
+  ],
+  [
+   "The crosswalk sounds like a machine gun",
+   "/signals/#why-do-crosswalks-make-a-machine-gun-sound"
+  ],
+  [
+   "Planes all day, suddenly",
+   "/aircraft/#why-are-planes-suddenly-flying-over-my-house"
+  ],
+  [
+   "Leaf blowers. Again.",
+   "/construction/#why-can-you-hear-a-leaf-blower-from-blocks-away"
+  ],
+  [
+   "I can't hear you in this restaurant",
+   "/health/#why-do-restaurants-get-so-loud"
+  ],
+  [
+   "My ears are ringing",
+   "/health/#does-tinnitus-from-a-concert-go-away"
+  ],
+  [
+   "I can't tell where the ambulance is",
+   "/sirens/#why-can-t-i-tell-which-direction-a-siren-is-coming-from"
+  ]
+ ],
+ "headings": {},
+ "also": {},
+ "nextdoor": {
+  "basics": [
+   {
+    "at": "why-can-i-hear-bass-through-my-wall-but-not-voices",
+    "name": "The Stack",
+    "url": "https://stack.cold.fyi/bass/#why-does-bass-sound-different-in-every-spot-indoors",
+    "text": "Why does bass sound different in every spot indoors?"
+   }
+  ],
+  "health": [
+   {
+    "at": "does-tinnitus-from-a-concert-go-away",
+    "name": "The Stack",
+    "url": "https://stack.cold.fyi/loudness/#how-common-are-hearing-loss-and-tinnitus",
+    "text": "How common are hearing loss and tinnitus?"
+   }
+  ],
+  "sirens": [
+   {
+    "at": "what-are-outdoor-warning-sirens-and-why-do-they-test-them",
+    "name": "The Alarm",
+    "url": "https://alarm.cold.fyi/sirens/#when-are-sirens-tested-around-the-world",
+    "text": "When are sirens tested around the world?"
+   }
+  ],
+  "signals": [
+   {
+    "at": "what-is-the-little-tune-before-a-train-leaves-in-japan",
+    "name": "The Chime",
+    "url": "https://chime.cold.fyi/transit/#why-do-japanese-train-stations-play-melodies",
+    "text": "Why do Japanese train stations play melodies?"
+   },
+   {
+    "at": "why-do-crossings-in-japan-play-bird-songs-and-music",
+    "name": "The Truck",
+    "url": "https://truck.cold.fyi/world/#why-do-taiwan-s-garbage-trucks-play-beethoven",
+    "text": "Why do Taiwan's garbage trucks play Beethoven?"
+   },
+   {
+    "at": "why-do-electric-cars-make-a-sound-at-low-speed",
+    "name": "The Horn",
+    "url": "https://horn.cold.fyi/car/#why-do-electric-cars-hum",
+    "text": "Why do electric cars hum?"
+   }
+  ],
+  "transit": [
+   {
+    "at": "how-loud-is-a-train-horn-and-why-do-trains-honk-at-night",
+    "name": "The Horn",
+    "url": "https://horn.cold.fyi/train/#why-do-trains-blow-their-horns-at-crossings",
+    "text": "Why do trains blow their horns at crossings?"
+   }
+  ]
+ }
+}

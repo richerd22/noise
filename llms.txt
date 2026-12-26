@@ -61,3 +61,6 @@ A cited field guide (307 sources, about 42,828 words) to the sound of a city: wh
 - Do noise barriers actually work? For homes directly behind them, barriers cut about 5 to 10 dBA, which at the top of that range is roughly half as loud. Effectiveness drops off beyond about 300 to 500 feet (90 to 150 m) from the road.
 - Why did flight paths change over my neighborhood? Since the 2010s the FAA has moved many airports to satellite-guided RNAV routes that planes fly very precisely, concentrating flights over the same tracks. In Phoenix, new routes in 2014 brought more complaints in two weeks than in the prior year, and a federal court vacated them in 2017.
 - What is the legal decibel limit for concerts in France? Under Decree 2017-1244, amplified sound anywhere the public has access is capped at 102 dB(A) and 118 dB(C), each averaged over 15 minutes. Events for children up to age 6 are capped at 94 dB(A) and 104 dB(C).
+
+## Search data
+- Every passage with its heading, link and plain text: https://noise.cold.fyi/finds.json
