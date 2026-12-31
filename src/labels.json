@@ -1,0 +1,30 @@
+{
+ "Decibel arithmetic: two 90 dBA trucks together measure 93 dBA, because doubling the sound energy adds 3 dB. Each 10 dB step is ten times the energy and sounds about twice as loud: 70 dB sounds twice as loud as 60, 80 four times, 90 eight times.": [
+  1.1,
+  703
+ ],
+ "Two common 24-hour noise metrics. The US Day-Night Level adds 10 decibels to sound between 10 p.m. and 7 a.m. The EU day-evening-night level adds 5 decibels from 7 to 11 p.m. and 10 decibels from 11 p.m. to 7 a.m.": [
+  1,
+  774
+ ],
+ "Sound falls about 6 dB per doubling of distance from a point source (90 dBA at 15 meters, 84 at 30, 78 at 60) but only about 3 dB from a line source such as a highway (90, 87, 84).": [
+  1,
+  817
+ ],
+ "Illustration of the mass law: the same wall blocks progressively more sound as frequency rises, about 6 decibels more per doubling of frequency, so low bass passes through far more easily than treble.": [
+  1,
+  774
+ ],
+ "US workplace noise limits: NIOSH recommends no more than 8 hours at 85 dBA, halving the time for every 3 dB more (15 minutes at 100 dBA). OSHA's legal limit allows 8 hours at 90 dBA, halving for every 5 dB (15 minutes at 115 dBA).": [
+  1.2,
+  671
+ ],
+ "Decibel ruler from 0 to 150 decibels with 47 everyday sounds and 8 exposure limits from this guide.": [
+  1.1,
+  870
+ ],
+ "Schematic of three siren tones as pitch over time: wail rises and falls slowly, yelp rises and falls quickly, hi-lo alternates between two pitches.": [
+  1.2,
+  645
+ ]
+}
